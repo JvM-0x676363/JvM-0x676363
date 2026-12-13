@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="236" viewBox="0 0 440 236" role="img" aria-label="Profile status: projects online 2, repos starred 171, contributions, last year 177, current streak 1 day, longest streak 4 days, on github since 2025">
+<title>Profile status: projects online 2, repos starred 171, contributions, last year 177, current streak 1 day, longest streak 4 days, on github since 2025</title>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#e8e4dc}
+.m{fill:#a8a3a3} .a{fill:#ffb000} .b{font-weight:700}
+.r{opacity:0;animation:in .35s ease-out forwards}
+.bar{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:grow .7s ease-out forwards}
+@keyframes in{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+@keyframes grow{to{transform:scaleX(1)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;transform:none!important}}
+</style>
+<rect x=".5" y=".5" width="439" height="235" rx="6" fill="#0b0d10" stroke="#676363"/>
+<path d="M7 19V7H19 M421 7H433V19 M433 217V229H421 M19 229H7V217" fill="none" stroke="#e8e4dc" stroke-width="1.5" opacity=".7"/>
+<text x="26" y="36" font-size="11" class="m" letter-spacing="1">STATUS // 0x676363</text><line x1="26" y1="48" x2="414" y2="48" stroke="#676363"/><text class="r" x="26" y="76" font-size="13" style="animation-delay:0.20s"><tspan class="m">[</tspan>ok<tspan class="m">]</tspan> projects online</text><text class="r" x="414" y="76" font-size="13" text-anchor="end" style="animation-delay:0.20s">2</text><text class="r" x="26" y="102" font-size="13" style="animation-delay:0.32s"><tspan class="m">[</tspan>ok<tspan class="m">]</tspan> repos starred</text><text class="r" x="414" y="102" font-size="13" text-anchor="end" style="animation-delay:0.32s">171</text><text class="r" x="26" y="128" font-size="13" style="animation-delay:0.44s"><tspan class="m">[</tspan>ok<tspan class="m">]</tspan> contributions, last year</text><text class="r" x="414" y="128" font-size="13" text-anchor="end" style="animation-delay:0.44s">177</text><text class="r" x="26" y="154" font-size="13" style="animation-delay:0.56s"><tspan class="m">[</tspan>ok<tspan class="m">]</tspan> current streak</text><text class="r" x="414" y="154" font-size="13" text-anchor="end" style="animation-delay:0.56s">1 day</text><text class="r" x="26" y="180" font-size="13" style="animation-delay:0.68s"><tspan class="m">[</tspan>ok<tspan class="m">]</tspan> longest streak</text><text class="r" x="414" y="180" font-size="13" text-anchor="end" style="animation-delay:0.68s">4 days</text><text class="r" x="26" y="206" font-size="13" style="animation-delay:0.80s"><tspan class="m">[</tspan>ok<tspan class="m">]</tspan> on github since</text><text class="r" x="414" y="206" font-size="13" text-anchor="end" style="animation-delay:0.80s">2025</text>
+</svg>

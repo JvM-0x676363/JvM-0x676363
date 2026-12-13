@@ -1,0 +1,44 @@
+name: Update profile cards
+
+on:
+  schedule:
+    - cron: "37 6 * * *" # daily at 06:37 UTC, after nice-to-know updates
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - build.py
+
+permissions: {}
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: false
+
+jobs:
+  update:
+    # skip in forks and on any branch other than main
+    if: github.repository == 'JvM-0x676363/JvM-0x676363' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Build cards
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 build.py
+
+      - name: Commit changes
+        run: |
+          git add assets/
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update profile cards $(date -u +%F)"
+          git push
