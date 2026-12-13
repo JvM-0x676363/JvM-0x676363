@@ -87,7 +87,7 @@ def fetch() -> dict:
     current, longest = streaks(days)
     return {
         "since": created[:4],
-        "own_count": sum(1 for r in repos if not r["fork"]),
+        "own_count": sum(1 for r in repos if not r["fork"] and r["name"] != USER),
         "stars_total": len(stars),
         "areas": sorted(areas, key=lambda a: a[1], reverse=True),
         "contributions": cal["totalContributions"],
